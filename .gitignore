@@ -1,0 +1,37 @@
+# Ignore large data directories
+datahive/
+data_to_import/
+pgdata/
+rsults saved/
+
+# Ignore Docker volumes and generated data
+spark_outputs/
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.bak
+
+# Keep data/ and others/ directories (will be tracked in git)
+# These are exceptions to the ignore rules above
+!data/
+!others/
